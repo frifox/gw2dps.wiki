@@ -9,3 +9,5 @@ However,
 Thanks again for this tool keep up the great work!!!!
 
 Also one bug however minor with base vitality in the players list it shows +192 it's not 100% accurate I had a friend strip naked and remove all skills ect. showed +192.
+
+MOD EDIT: You should probably make this into an [issue](https://github.com/frifox/gw2dps/issues) so we can see it. Nobody checks the wiki.
